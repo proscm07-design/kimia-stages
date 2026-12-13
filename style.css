@@ -1,0 +1,120 @@
+:root {
+  --fond: #f7f6f2;
+  --carte: #ffffff;
+  --texte: #1d1d1f;
+  --discret: #5b5b63;
+  --trait: #e3e1da;
+  --accent: #2b4c7e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #141518;
+    --carte: #1c1e22;
+    --texte: #ececef;
+    --discret: #a3a3ad;
+    --trait: #2e3036;
+    --accent: #8fb0e3;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+}
+
+.carte {
+  background: var(--carte);
+  border: 1px solid var(--trait);
+  border-radius: 14px;
+  padding: 2rem 1.75rem;
+}
+
+.carte + .carte {
+  margin-top: 2rem;
+}
+
+h1 {
+  font-size: 1.9rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  margin: 2rem 0 0.5rem;
+}
+
+p,
+ul {
+  margin: 0 0 0.9rem;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+li + li {
+  margin-top: 0.35rem;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.15em;
+}
+
+.discret {
+  color: var(--discret);
+  font-size: 0.95rem;
+}
+
+.langues {
+  margin: 0 0 1.5rem;
+  font-size: 0.95rem;
+}
+
+footer {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+  color: var(--discret);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 16px;
+  }
+
+  main {
+    padding-top: 1.5rem;
+  }
+
+  .carte {
+    padding: 1.5rem 1.15rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
